@@ -1,0 +1,11 @@
+<nav>
+  <div class="nav-logo"><span>// </span>brunocastro.dev</div>
+  <ul class="nav-links">
+    <li *ngFor="let link of links">
+      <a [href]="link.href" (click)="scrollTo(link.href, $event)">{{ link.label }}</a>
+    </li>
+    <li>
+      <a href="#cv" class="nav-cv" (click)="scrollTo('#cv', $event)">↓ Currículo</a>
+    </li>
+  </ul>
+</nav>

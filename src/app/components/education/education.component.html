@@ -1,0 +1,13 @@
+<section id="education">
+  <div class="section-tag">education</div>
+  <h2 class="section-title">Formação</h2>
+
+  <div class="edu-grid reveal">
+    <div class="edu-card" *ngFor="let c of courses">
+      <span class="edu-badge">{{ c.badge }}</span>
+      <div class="edu-degree">{{ c.degree }}</div>
+      <div class="edu-inst">{{ c.institution }}</div>
+      <div class="edu-period">{{ c.period }}</div>
+    </div>
+  </div>
+</section>

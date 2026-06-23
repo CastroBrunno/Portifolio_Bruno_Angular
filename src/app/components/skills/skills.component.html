@@ -1,0 +1,18 @@
+<section id="skills">
+  <div class="section-tag">tech_stack</div>
+  <h2 class="section-title">Habilidades</h2>
+
+  <div class="skills-grid reveal">
+    <div class="skill-card" *ngFor="let cat of categories">
+      <div class="skill-card-title">{{ cat.title }}</div>
+      <div class="tags">
+        <span
+          class="tag"
+          [class.hi]="tag.highlight"
+          *ngFor="let tag of cat.tags">
+          {{ tag.label }}
+        </span>
+      </div>
+    </div>
+  </div>
+</section>

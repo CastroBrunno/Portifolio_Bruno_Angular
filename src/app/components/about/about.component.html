@@ -1,0 +1,41 @@
+<section id="about">
+  <div class="section-tag">about_me</div>
+  <h2 class="section-title">Sobre Mim</h2>
+
+  <div class="about-grid reveal">
+    <div class="about-text">
+      <p>
+        Olá! Sou <strong>Bruno Leandro de Castro Sousa</strong>, 23 anos, de Monte Mor, SP.
+        Desenvolvedor Back-End em formação, atualmente estagiando na área de sistemas da
+        <strong>EPTV Campinas</strong>.
+      </p>
+      <p>
+        Trabalho com o ERP Datasul (TOTVS), atuando em suporte, manutenção e otimização de
+        processos internos. Tenho experiência prática com
+        <strong>Java, Spring Boot, JPA Hibernate, Node.js e PostgreSQL</strong>.
+      </p>
+      <p>
+        Antes disso, acumulei mais de 3 anos em suporte de TI e infraestrutura na Prefeitura
+        de Monte Mor. Estudo <strong>ADS na UniFavip Wyden</strong>, tenho inglês conversacional
+        e estou sempre buscando o próximo nível técnico.
+      </p>
+
+      <div class="about-info">
+        <div class="info-row" *ngFor="let info of infos">
+          <span class="info-lbl">{{ info.label }}</span>
+          <span class="info-val">
+            <a *ngIf="info.link" [href]="info.link" target="_blank">{{ info.value }}</a>
+            <ng-container *ngIf="!info.link">{{ info.value }}</ng-container>
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-stats">
+      <div class="stat" *ngFor="let s of stats">
+        <div class="stat-n">{{ s.num }}</div>
+        <div class="stat-d">{{ s.desc }}</div>
+      </div>
+    </div>
+  </div>
+</section>

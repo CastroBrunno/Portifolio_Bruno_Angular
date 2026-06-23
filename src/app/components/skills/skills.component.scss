@@ -1,0 +1,66 @@
+#skills {
+  background: var(--bg2);
+  padding: 6rem 4rem;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.skill-card {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 1.5rem;
+  transition: border-color 0.2s;
+
+  &:hover {
+    border-color: rgba(187, 255, 0, 0.2);
+  }
+}
+
+.skill-card-title {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--accent);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tag {
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  color: var(--text);
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  padding: 0.3rem 0.65rem;
+  border-radius: 2px;
+  letter-spacing: 0.03em;
+  transition: border-color 0.2s, color 0.2s;
+
+  &:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+
+  &.hi {
+    color: var(--accent);
+    border-color: rgba(187, 255, 0, 0.25);
+    background: rgba(187, 255, 0, 0.05);
+  }
+}
+
+@media (max-width: 900px) {
+  #skills { padding: 4rem 1.5rem; }
+}

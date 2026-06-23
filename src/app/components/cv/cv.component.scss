@@ -1,0 +1,77 @@
+#cv {
+  background: var(--bg);
+  padding: 6rem 4rem;
+}
+
+.cv-box {
+  max-width: 720px;
+  background: var(--bg2);
+  border: 1px solid rgba(187, 255, 0, 0.15);
+  border-radius: 4px;
+  padding: 2rem 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.cv-left {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.cv-icon {
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  background: rgba(187, 255, 0, 0.07);
+  border: 1px solid rgba(187, 255, 0, 0.2);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+}
+
+.cv-title {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.2rem;
+}
+
+.cv-sub {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.btn-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--accent);
+  color: #000;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 500;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 2px;
+  cursor: pointer;
+  text-decoration: none;
+  letter-spacing: 0.04em;
+  transition: opacity 0.2s, transform 0.2s;
+
+  &:hover {
+    opacity: 0.88;
+    transform: translateY(-1px);
+  }
+}
+
+@media (max-width: 900px) {
+  #cv { padding: 4rem 1.5rem; }
+  .cv-box { flex-direction: column; }
+}

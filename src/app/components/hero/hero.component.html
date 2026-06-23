@@ -1,0 +1,35 @@
+<section id="hero">
+  <div class="hero-content reveal">
+    <div class="hero-tag">&#x2022; Back-End Developer · Estagiário EPTV Campinas</div>
+    <h1 class="hero-name">
+      Bruno<br>
+      <span class="accent">Leandro</span><br>
+      de Castro
+    </h1>
+    <p class="hero-sub">
+      Desenvolvedor <strong>Back-End</strong> em formação. Trabalhando com
+      <strong>TOTVS Datasul (ERP)</strong> na EPTV. Estudante de ADS na
+      UniFavip, com experiência real em ambientes corporativos e paixão por
+      sistemas bem construídos.<span class="cursor"></span>
+    </p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn-primary" (click)="scrollTo('#projects', $event)">→ Ver Projetos</a>
+      <a href="#contact" class="btn-ghost" (click)="scrollTo('#contact', $event)">Entrar em Contato</a>
+    </div>
+  </div>
+
+  <div class="hero-photo reveal">
+    <div class="photo-frame">
+      <div class="photo-deco"></div>
+      <div class="photo-box">
+        <img src="assets/bruno1.jpg" alt="Bruno Leandro" />
+        <div class="photo-corner tl"></div>
+        <div class="photo-corner tr"></div>
+        <div class="photo-corner bl"></div>
+        <div class="photo-corner br"></div>
+      </div>
+      <input #photoInput type="file" accept="image/*" (change)="onPhotoChange($event)" style="display:none" />
+      <div class="photo-label">// bruno.jpg</div>
+    </div>
+  </div>
+</section>
