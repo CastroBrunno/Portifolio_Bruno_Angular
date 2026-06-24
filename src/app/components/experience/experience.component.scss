@@ -37,6 +37,8 @@
   color: var(--muted);
   text-align: right;
   padding-top: 0.1rem;
+  position: relative;
+  z-index: 2;
 }
 
 .tl-dot {
@@ -48,6 +50,7 @@
   border: 2px solid var(--accent);
   border-radius: 50%;
   background: var(--bg);
+  z-index: 1;
 }
 
 .tl-body {

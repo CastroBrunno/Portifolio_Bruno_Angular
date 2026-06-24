@@ -25,15 +25,7 @@ export class ProjectsComponent {
       description: 'API REST desenvolvida em Java com Spring Boot para gerenciamento de autenticação de usuários. Integrada ao PostgreSQL, a API oferece endpoints para cadastro de novos usuários e login de usuários já registrados, com validação de credenciais e controle de acesso seguro.',
       techs: ['Java', 'Spring Boot', 'PostgreSQL', 'Swagger'],
       githubUrl: 'https://github.com/CastroBrunno/API-Funcionarios-Spring',
-      demoUrl: '#'
-    },
-    {
-      icon: '⚡',
-      title: 'API Node.js',
-      description: 'Coloque aqui um projeto back-end com Node.js. CRUD completo, autenticação JWT, integração com banco? Descreva e adicione o link do GitHub.',
-      techs: ['Node.js', 'JavaScript', 'PostgreSQL', 'REST'],
-      githubUrl: 'https://github.com/CastroBrunno',
-      demoUrl: '#'
+      demoUrl: 'https://github.com/CastroBrunno/API-Funcionarios-Spring'
     },
     {
       icon: '🌐',
