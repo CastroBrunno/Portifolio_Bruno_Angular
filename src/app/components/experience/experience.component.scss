@@ -15,6 +15,7 @@
   gap: 2rem;
   position: relative;
   padding-bottom: 2.5rem;
+  align-items: start;
 
   &::before {
     content: '';
@@ -36,9 +37,12 @@
   font-size: 0.72rem;
   color: var(--muted);
   text-align: right;
-  padding-top: 0.1rem;
+  padding-top: 0.5rem;
   position: relative;
   z-index: 2;
+  display: flex;
+  align-items: center;
+  height: 13px;
 }
 
 .tl-dot {
