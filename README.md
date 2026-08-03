@@ -60,17 +60,6 @@ src/
 
 ---
 
-## ✏️ Como personalizar
-
-- **Projetos reais:** edite o array `projects` em `projects.component.ts`
-- **Experiências:** edite o array `experiences` em `experience.component.ts`
-- **Skills:** edite o array `categories` em `skills.component.ts`
-- **Links sociais:** edite o array `socials` em `contact.component.ts`
-- **Currículo:** o PDF já está embutido no componente `cv.component.ts`
-- **Foto:** clique na área de foto no hero ao rodar o projeto
-
----
-
 ## 🎨 Tecnologias
 - Angular 17 (Standalone Components)
 - SCSS (com CSS Variables)
